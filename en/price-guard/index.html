@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<!-- Google tag (gtag.js) + consent mode -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var zc=null;try{zc=localStorage.getItem('zm_consent');}catch(e){}
+gtag('consent','default',{analytics_storage:zc==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Guard by Zarmumia — catch the quiet price rises in your supplier invoices</title>
+<meta name="description" content="Price Guard is a free Claude plugin for business owners: it reads the supplier invoices you already have and shows what got more expensive, including small raises that add up, new fees and smaller packs at the same price. It drafts a polite question to the supplier, and never sends or pays anything.">
+<link rel="canonical" href="https://zarmumia.co.il/en/price-guard/">
+<link rel="alternate" hreflang="he" href="https://zarmumia.co.il/price-guard/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/price-guard/">
+<link rel="icon" href="/assets/gecko_teal.png">
+<meta property="og:title" content="Price Guard by Zarmumia">
+<meta property="og:description" content="Suppliers raise prices quietly. Price Guard catches it in your invoices and drafts a polite question to the supplier.">
+<meta property="og:url" content="https://zarmumia.co.il/en/price-guard/">
+<meta property="og:type" content="website">
+<style>
+  :root{--amber:#B5651D;--amber-d:#8F4C12;--amber-l:#C9772A;--amber-soft:#FBF0E2;--teal:#0E6B66;--teal-soft:#E3F0EE;--red:#B42318;--red-soft:#FDECEA;--bg:#F7F5F1;--ink:#1F1A14;--muted:#6B6155;--line:#E8E1D6;--panel:#FFFFFF}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 90% -12%,#F6E3CC 0%,var(--bg) 62%) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:var(--teal)}
+  ::selection{background:var(--amber);color:#fff}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--amber-d);font-size:22px;text-decoration:none}
+  .brand img{width:36px;height:36px}
+  .by{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--teal);text-decoration:none}
+  .by img{width:20px;height:20px}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:32px 0 48px}
+  h1{font-size:46px;line-height:1.08;margin:0 0 16px;color:var(--ink);letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--amber)}
+  .lead{font-size:20px;color:var(--muted);margin:0 0 24px}
+  .cta{display:inline-block;background:var(--amber);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 10px 24px -12px rgba(143,76,18,.6)}
+  .cta:hover{background:var(--amber-d)}
+  .cta2{display:inline-block;margin-inline-start:10px;color:var(--teal);padding:12px 6px;text-decoration:none;font-weight:bold}
+  .small{display:block;margin-top:12px;font-size:14px;color:var(--muted)}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 50px -24px rgba(31,26,20,.35);overflow:hidden}
+  .card .h{background:linear-gradient(135deg,var(--amber-d),var(--amber) 70%,var(--amber-l));color:#fff;padding:14px 18px}
+  .card .h b{font-size:20px}
+  .card .h .big{font-size:28px;font-weight:800;display:block;margin-top:6px}
+  .card .h small{opacity:.9;font-size:13px}
+  .card .body{padding:6px 18px 14px}
+  .item{padding:10px 0;border-bottom:1px solid var(--line)}
+  .item:last-of-type{border:0}
+  .item small{display:block;color:var(--muted);font-size:13px}
+  .item b{font-size:15px}
+  .tag{float:inline-end;font-size:12px;font-weight:bold;padding:2px 10px;border-radius:999px;margin-inline-start:8px}
+  .tag.red{background:var(--red-soft);color:var(--red)}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+  .tag.yel{background:#FFF4E0;color:#9A5B00}
+  .tag.teal{background:var(--teal-soft);color:var(--teal)}
+  .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .demo{font-size:12px;color:var(--muted);margin:8px 0 0}
+  h2{font-size:27px;color:var(--ink);margin:0 0 18px}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .pain{font-size:19px;color:var(--muted);margin:0}
+  .pain b{color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .step .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--amber-soft);color:var(--amber-d);font-weight:bold;align-items:center;justify-content:center;margin-bottom:8px}
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .rules div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line);border-top:4px solid var(--amber)}
+  .rules div+div{border-top-color:var(--teal)}
+  .rules b{display:block;margin-bottom:4px}
+  ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.clean li::before{content:"✓ ";color:var(--teal);font-weight:bold}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+  footer img{width:34px;height:34px}
+  footer b{color:var(--teal)}
+  footer .slogan{color:var(--amber)}
+  @media (max-width:720px){.hero{grid-template-columns:1fr}.steps,.rules{grid-template-columns:1fr}h1{font-size:34px}.cta2{margin-inline-start:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./"><img src="/assets/gecko_teal.png" alt="">Price Guard</a>
+    <a class="by" href="https://zarmumia.co.il/en/"><img src="/assets/gecko_teal.png" alt="">by Zarmumia</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Suppliers raise prices quietly.<br><em>Now someone notices.</em></h1>
+      <p class="lead">Price Guard reads the supplier invoices already in your mail, your Drive or the folder you prepare for your accountant, and shows what got more expensive and what it cost you. Including small raises that add up over months, new fees, and a pack that shrank at the same price.</p>
+      <a class="cta" href="https://claude.ai/plugins/id/ce7ee09e-0677-4d22-950b-09d21ad52b5d%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">Add it free in Claude</a>
+      <a class="cta2" href="https://github.com/zarmumia/zarmumia-price-guard" target="_blank" rel="noopener">More on GitHub →</a>
+      <span class="small">A Claude plugin, listed in the Claude directory. Works in Claude, Cowork and Claude Code, in English and Hebrew.</span>
+    </div>
+    <div class="card" aria-label="A sample Price Guard page">
+      <div class="h"><b>Price Guard</b> <small>· Corner Bakery</small><span class="big"><span class="num">106.90 USD</span></span><small>extra paid on this week's invoices</small></div>
+      <div class="body">
+        <div class="item"><span class="tag amber">smaller pack</span><small>Roastery Bros · Espresso beans</small><b>1 kg → 750 g, per kg <span class="num">+10.0%</span></b><small>this invoice: <span class="num">54.00</span></small></div>
+        <div class="item"><span class="tag yel">creeping up</span><small>Meadow Dairy · Milk crate</small><b>50 → 51 → 52, in small steps <span class="num">+4.0%</span></b><small>each step alone too small for an alert</small></div>
+        <div class="item"><span class="tag teal">new fee</span><small>Golden Field Bakery Supply</small><b>Fuel surcharge, first time</b><small><span class="num">15.00</span></small></div>
+        <p class="demo">A sample with a made-up business and suppliers.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>The rises are buried in the invoices</h2>
+    <p class="pain">You check sales every day. Costs almost never. Invoices go straight to the accountant, and nobody compares them with last month. The flour went up 5%, the soap 6%, a "fuel surcharge" showed up one day and stayed, and the coffee came in a smaller bag at almost the same price. <b>None of it is big enough to notice alone. Together it eats the margin.</b></p>
+  </section>
+
+  <section>
+    <h2>What Price Guard catches</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><br><b>Price rises</b><br>Old and new price per unit, the percent, the invoice, and how much extra you paid.</div>
+      <div class="step"><span class="n">2</span><br><b>Small raises that add up</b><br>A supplier who adds 2% a month never crosses an alert. Price Guard also compares with the price a year back, and catches the creep.</div>
+      <div class="step"><span class="n">3</span><br><b>Smaller pack, same price</b><br>Compares the price per kg, liter or piece, so a hidden rise shows as a rise.</div>
+      <div class="step"><span class="n">4</span><br><b>New fees</b><br>Delivery, fuel, handling or service, the first time a supplier adds them.</div>
+      <div class="step"><span class="n">5</span><br><b>Only what is worth acting on</b><br>You set the percent and the smallest amount worth an alert. Everything smaller is one short line.</div>
+      <div class="step"><span class="n">6</span><br><b>A private page and a question to the supplier</b><br>After every check: a page with each item's price path, and a polite draft to the supplier, which you send.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Two rules that never change</h2>
+    <div class="rules">
+      <div><b>Read-only.</b>It never pays, sends, answers a supplier or changes anything in your mail or accounting. The question to the supplier is a draft, and you send it.</div>
+      <div><b>No guessed numbers.</b>Every price comes from an invoice line and is checked against its totals. A line that is not clear is never compared. Only the same item, in the same unit, from the same supplier.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who it is for</h2>
+    <ul class="clean">
+      <li>Businesses that buy from regular suppliers: clinics, salons, cafés, restaurants, workshops, contractors, offices and shops.</li>
+      <li>No purchasing system, accounting tool or online store needed. The invoices you already get are enough, even as a phone photo.</li>
+      <li>Anyone who feels costs creeping up and can't say exactly where.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your data stays with you</h2>
+    <ul class="clean">
+      <li>The price history lives in your folder or your own Google Sheet, readable without Claude and easy to share with your accountant. Zarmumia receives nothing.</li>
+      <li>Only invoice lines are kept: supplier, item, price and date. No phone numbers, bank details or people's names.</li>
+      <li>The comparisons run in your own conversation with Claude, and are checked against a worked example before anything is shown. Not financial advice.</li>
+    </ul>
+    <p class="note">What you need: a Claude subscription. Questions and feedback: <a href="mailto:info@zarmumia.co.il?subject=Price%20Guard">info@zarmumia.co.il</a></p>
+  </section>
+
+  <footer><img src="/assets/gecko_teal.png" alt="Zarmumia"><div><b>Zarmumia</b> · <span class="slogan">And suddenly, everything works.</span><br>Kfar Saba, Israel · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/en/">zarmumia.co.il</a> · <a href="/en/developments/">More tools</a> · <a href="/accessibility.html">Accessibility (Hebrew)</a> · <a href="/price-guard/" lang="he">עברית</a></div></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af25e1ce60da4e47a6f8aef2f327b9a2"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
