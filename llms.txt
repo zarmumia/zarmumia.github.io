@@ -17,6 +17,9 @@ How we work: first we interview the owner and the team, then measure where leads
 ## Products
 
 - [She Calendar](https://zarmumia.co.il/en/she-calendar/): a Google Calendar add-on that remembers recurring self-care and check-ups. Approved on the Google Workspace Marketplace
+- [First Leads](https://zarmumia.co.il/en/first-leads/): a Claude plugin that coaches freelancers and very young businesses to their first leads without paid ads. It finds and drafts; the person sends every message. Listed in the Claude directory, free
+- [No Surprises](https://zarmumia.co.il/en/no-surprises/): a Claude plugin for business owners: every morning, one private page shows what needs them before it becomes a surprise, money first. Read-only, no CRM needed. Listed in the Claude directory, free
+- [Price Guard](https://zarmumia.co.il/en/price-guard/): a Claude plugin that reads the supplier invoices a business already has and catches quiet price rises, including small raises that add up, new fees and smaller packs at the same price. Drafts a polite question to the supplier; never sends or pays. Listed in the Claude directory, free
 - [Developments](https://zarmumia.co.il/en/developments/): tools and products we build
 
 ## Open-source tools
