@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<!-- Google tag (gtag.js) + consent mode -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var zc=null;try{zc=localStorage.getItem('zm_consent');}catch(e){}
+gtag('consent','default',{analytics_storage:zc==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Playbook של זרמומיה — ספר הנהלים של העסק, מהראיונות עם הצוות</title>
+<meta name="description" content="Team Playbook הוא תוסף חינמי ל-Claude לבעלי עסקים עם צוות: Claude מראיין אותך, כל עובד ממלא טופס קצר, ומתקבל ספר נהלים — מי אחראי על מה, נהלים צעד אחר צעד, מה עושים כשמשהו משתבש, יעדים ומדדים ושבוע ראשון לעובד חדש — בגוגל דוקס ושיטס שלך.">
+<link rel="canonical" href="https://zarmumia.co.il/team-playbook/">
+<link rel="alternate" hreflang="he" href="https://zarmumia.co.il/team-playbook/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/team-playbook/">
+<link rel="icon" href="/assets/gecko_teal.png">
+<meta property="og:title" content="Team Playbook של זרמומיה">
+<meta property="og:description" content="להוציא את העסק מהראש: ספר נהלים שנכתב מהתשובות של הצוות עצמו, ומראה איפה הדברים לא מתאימים.">
+<meta property="og:url" content="https://zarmumia.co.il/team-playbook/">
+<meta property="og:type" content="website">
+<style>
+  :root{--amber:#0E6B66;--amber-d:#08423F;--amber-l:#1B8C85;--amber-soft:#E3F0EE;--teal:#B5651D;--teal-soft:#FBF0E2;--red:#B42318;--red-soft:#FDECEA;--bg:#F7F5F1;--ink:#1F1A14;--muted:#6B6155;--line:#E8E1D6;--panel:#FFFFFF}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 90% -12%,#D3EBE7 0%,var(--bg) 62%) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:var(--teal)}
+  ::selection{background:var(--amber);color:#fff}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--amber-d);font-size:22px;text-decoration:none}
+  .brand img{width:36px;height:36px}
+  .by{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--teal);text-decoration:none}
+  .by img{width:20px;height:20px}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:32px 0 48px}
+  h1{font-size:46px;line-height:1.08;margin:0 0 16px;color:var(--ink);letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--amber)}
+  .lead{font-size:20px;color:var(--muted);margin:0 0 24px}
+  .cta{display:inline-block;background:var(--amber);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 10px 24px -12px rgba(8,66,63,.6)}
+  .cta:hover{background:var(--amber-d)}
+  .cta2{display:inline-block;margin-inline-start:10px;color:var(--teal);padding:12px 6px;text-decoration:none;font-weight:bold}
+  .small{display:block;margin-top:12px;font-size:14px;color:var(--muted)}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 50px -24px rgba(31,26,20,.35);overflow:hidden}
+  .card .h{background:linear-gradient(135deg,var(--amber-d),var(--amber) 70%,var(--amber-l));color:#fff;padding:14px 18px}
+  .card .h b{font-size:20px}
+  .card .h .big{font-size:28px;font-weight:800;display:block;margin-top:6px}
+  .card .h small{opacity:.9;font-size:13px}
+  .card .body{padding:6px 18px 14px}
+  .item{padding:10px 0;border-bottom:1px solid var(--line)}
+  .item:last-of-type{border:0}
+  .item small{display:block;color:var(--muted);font-size:13px}
+  .item b{font-size:15px}
+  .tag{float:inline-end;font-size:12px;font-weight:bold;padding:2px 10px;border-radius:999px;margin-inline-start:8px}
+  .tag.red{background:var(--red-soft);color:var(--red)}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+  .tag.yel{background:#FFF4E0;color:#9A5B00}
+  .tag.teal{background:var(--teal-soft);color:var(--teal)}
+  .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .demo{font-size:12px;color:var(--muted);margin:8px 0 0}
+  h2{font-size:27px;color:var(--ink);margin:0 0 18px}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .pain{font-size:19px;color:var(--muted);margin:0}
+  .pain b{color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .step .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--amber-soft);color:var(--amber-d);font-weight:bold;align-items:center;justify-content:center;margin-bottom:8px}
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .rules div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line);border-top:4px solid var(--amber)}
+  .rules div+div{border-top-color:var(--teal)}
+  .rules b{display:block;margin-bottom:4px}
+  ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.clean li::before{content:"✓ ";color:var(--teal);font-weight:bold}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+  footer img{width:34px;height:34px}
+  footer b{color:var(--teal)}
+  footer .slogan{color:var(--amber)}
+  @media (max-width:720px){.hero{grid-template-columns:1fr}.steps,.rules{grid-template-columns:1fr}h1{font-size:34px}.cta2{margin-inline-start:0}}
+  .row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .row.hd{color:var(--muted);font-size:12px}
+  .open{margin-top:10px;background:#FBF0E2;border-radius:12px;padding:10px 12px;font-size:14px}
+  .open b{color:#8F4C12}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./"><img src="/assets/gecko_teal.png" alt="">Team Playbook</a>
+    <a class="by" href="https://zarmumia.co.il/"><img src="/assets/gecko_teal.png" alt="">מבית זרמומיה</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>להוציא את העסק מהראש.<br><em>מהתשובות של הצוות עצמו.</em></h1>
+      <p class="lead">Claude מראיין אותך, כל עובד ממלא טופס קצר מהטלפון, ומתקבל ספר נהלים אמיתי: מי אחראי על מה, איך עושים כל משימה, מה עושים כשמשהו משתבש, יעדים ומדדים, ושבוע ראשון לעובד חדש. ואיפה שאתם והצוות מתארים משהו אחרת, הספר מראה את זה, ואתם מחליטים.</p>
+      <a class="cta" href="https://claude.ai/plugins/id/6fbdba0b-5bbb-47ab-96c8-db5cfcb621c1%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">להתקנה חינם ב-Claude</a>
+      <a class="cta2" href="https://github.com/zarmumia/zarmumia-team-playbook" target="_blank" rel="noopener">עוד פרטים ב-GitHub ←</a>
+      <span class="small">תוסף ל-Claude, רשום בספרייה הרשמית של Claude. עובד ב-Claude, ב-Cowork וב-Claude Code, בעברית ובאנגלית.</span>
+    </div>
+    <div class="card" aria-label="דוגמה לספר נהלים">
+      <div class="h"><b>Team Playbook</b> <small>· סטודיו לילה</small><span class="big">מי אחראי על מה</span><small>גרסה 1 · נכתב מהתשובות של הצוות</small></div>
+      <div class="body">
+        <div class="row hd"><span>משימה</span><span>אחראי</span><span>כל כמה</span></div>
+        <div class="row"><span>אישור תורים</span><span>קבלה · נועה</span><span>יומי</span></div>
+        <div class="row"><span>הזמנת צבע לשיער</span><span>—</span><span>לפי צורך</span></div>
+        <div class="row"><span>סגירה בערב</span><span>—</span><span>יומי</span></div>
+        <div class="open"><b>פתוח O1:</b> הבעלים ומאיה אמרו שהקבלה מזמינה צבע. נועה אמרה שזה של מאיה. מי?</div>
+        <p class="demo">דוגמה עם עסק בדיוני.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>כל העסק יושב בראש של מישהו</h2>
+    <p class="pain">איך עושים את העבודה יושב בראש, בעיקר בראש של בעל העסק. זה עובד עד שמישהו בחופש, מישהו עוזב, או מישהו חדש מגיע וכל אחד מסביר לו אחרת. לכתוב נהלים לוקח שבועות שאין לאף אחד. <b>וספר שבעל העסק כותב לבד מתאר איך הוא חושב שהעבודה נעשית, לא איך היא באמת נעשית.</b></p>
+  </section>
+
+  <section>
+    <h2>מה מקבלים</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><br><b>מי אחראי על מה</b><br>כל משימה, האחראי עליה, מי מחליף, וכל כמה זמן.</div>
+      <div class="step"><span class="n">2</span><br><b>נהלים צעד אחר צעד</b><br>לכל תפקיד, כמו שמי שעושה את העבודה תיאר אותה, עם הכלים ואיך יודעים שזה נעשה טוב.</div>
+      <div class="step"><span class="n">3</span><br><b>כשמשהו משתבש</b><br>הבעיות שחוזרות, מה עושים, ולמי פונים.</div>
+      <div class="step"><span class="n">4</span><br><b>יעדים ומדדים</b><br>לכל תפקיד, מהיעדים שלך ומהתשובות של הצוות. בגוגל שיטס, פתוח לכולם.</div>
+      <div class="step"><span class="n">5</span><br><b>שבוע ראשון לעובד חדש</b><br>מה קוראים קודם, את מי שואלים על מה, ומה חדשים בדרך כלל מפספסים.</div>
+      <div class="step"><span class="n">6</span><br><b>מה לא מתאים</b><br>משימה שמתוארת אחרת, ששניים חושבים שהיא שלהם, או שאף אחד לא אחראי עליה. הספר מראה, ואתם מחליטים.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>שני כללים שלא משתנים</h2>
+    <div class="rules">
+      <div><b>מתאר את העבודה, לא שופט אנשים.</b>הספר אף פעם לא מדרג, משווה או מעריך עובדים. כל עובד יודע מראש שהתשובות שלו מגיעות לבעל העסק ונכנסות לספר.</div>
+      <div><b>שום צעד לא ממציאים.</b>כל נוהל, אחראי ומדד מגיע ממה שמישהו אמר, וכתוב ממי. מה שאף אחד לא אמר נכנס ל"עדיין פתוח". בלי מדיניות העסקה ובלי ייעוץ משפטי.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>למי זה מתאים</h2>
+    <ul class="clean">
+      <li>עסקים של 2 עד 15 אנשים: קליניקות, מספרות, משרדים, חנויות, סדנאות, משרדי פרסום ומסעדות.</li>
+      <li>מי שעומד לגייס עובד ראשון, או שכבר גייס ומסביר הכול שוב ושוב.</li>
+      <li>מי שרוצה לצאת לחופש בלי שהעסק נעצר.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>המידע שלך נשאר אצלך</h2>
+    <ul class="clean">
+      <li>הספר בגוגל דוקס ושיטס שלך, והטפסים ב-Tally או ב-Jotform שלך. אתם בוחרים עם מי לשתף. זרמומיה לא מקבלת כלום.</li>
+      <li>נשמרים רק שמות פרטיים, תפקידים ואיך עושים את העבודה. בלי טלפונים, בלי כתובות ובלי פרטים אישיים.</li>
+      <li>שום דבר לא נשלח בשמך. ההודעות לצוות הן טיוטות, ואתם שולחים.</li>
+    </ul>
+    <p class="note">מה צריך: מנוי Claude. רשות: Tally (חינם) או Jotform לטפסים, וחשבון גוגל לספר. שאלות ופידבק: <a href="mailto:info@zarmumia.co.il?subject=Team%20Playbook">info@zarmumia.co.il</a></p>
+  </section>
+
+  <footer><img src="/assets/gecko_teal.png" alt="זרמומיה"><div><b>זרמומיה</b> · <span class="slogan">ופתאום הכול עובד.</span><br>כפר סבא · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/">zarmumia.co.il</a> · <a href="/developments/">עוד כלים</a> · <a href="/accessibility.html">הצהרת נגישות</a> · <a href="/en/team-playbook/" lang="en">English</a></div></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af25e1ce60da4e47a6f8aef2f327b9a2"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
