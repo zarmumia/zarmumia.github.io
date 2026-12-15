@@ -8,8 +8,8 @@ nav{margin-top:6px;font-size:15px}nav a{color:#CFE3DF;margin-inline-end:16px}foo
 <body><header><a href="team-playbook-home.html">Team Playbook</a><nav><a href="team-playbook-home.html">Home</a><a href="team-playbook-privacy.html">Privacy</a><a href="team-playbook-terms.html">Terms</a><a href="team-playbook-privacy-he.html" lang="he">עברית</a></nav></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated: 14 December 2026</p>
-<p>This policy explains how the Team Playbook add-on for Google Sheets ("the add-on") accesses, uses, stores and shares Google user data. The add-on is made by Zarmumia (פני רבינוביץ, sole proprietor) ("we"), 75 Rothschild St., Kfar Saba, Israel.</p>
+<p class="muted">Last updated: 15 December 2026</p>
+<p>This policy explains how the Team Playbook add-on for Google Sheets ("the add-on") accesses, uses, stores and shares Google user data. The add-on is made by Zarmumia (פאני רבינוביץ, sole proprietor) ("we"), 75 Rothschild St., Kfar Saba, Israel.</p>
 <h2>The short version</h2>
 <ul>
 <li>The add-on runs inside your own Google account. Everything it makes stays in your own Google Sheets, Google Forms, Google Docs, Google Drive and Google Calendar.</li>
@@ -20,7 +20,7 @@ nav{margin-top:6px;font-size:15px}nav a{color:#CFE3DF;margin-inline-end:16px}foo
 <ul>
 <li><strong>The open spreadsheet</strong> (only the one where you open the add-on): to read and write the tabs TP Team, TP Tasks, TP Decisions and TP Drafts.</li>
 <li><strong>Google Forms</strong>: to create the team form and read its answers. The answers stay in your Google Forms.</li>
-<li><strong>Google Docs</strong>: to write the playbook document you ask for.</li>
+<li><strong>Google Docs</strong>: to write the playbook document you ask for. The add-on can open only documents it created or you opened with it, not your other documents.</li>
 <li><strong>Google Drive, only files the add-on creates</strong>: to put the form and the playbook in one folder. The add-on cannot see your other Drive files.</li>
 <li><strong>Sending email as you</strong>: only the invitation email, to the addresses you typed into the team list, after you see a preview and press Send.</li>
 <li><strong>Google Calendar events</strong>: only to create the one review reminder you ask for, in your own calendar.</li>
@@ -34,6 +34,15 @@ nav{margin-top:6px;font-size:15px}nav a{color:#CFE3DF;margin-inline-end:16px}foo
 <li>Settings (which form and document belong to this spreadsheet, today's draft count): in the spreadsheet's add-on settings, which only the add-on reads. Your language choice: in your own add-on settings.</li>
 </ul>
 <p>Anyone you share the spreadsheet, the form or the document with can read what is in them. You control that sharing in Google, not us.</p>
+<h2>How we protect your data</h2>
+<p>Security procedures are in place to protect the confidentiality of your data:</p>
+<ul>
+<li><strong>Encryption.</strong> Your spreadsheet, form and playbook are kept in your Google Drive, where Google encrypts data in transit and at rest. The add-on sends data to the Gemini API only over an encrypted connection (HTTPS).</li>
+<li><strong>No copies with us.</strong> We have no server or database, so your team's names, emails, answers and decisions are not stored with us.</li>
+<li><strong>Limited access.</strong> In Google Drive, the add-on can reach only the open spreadsheet, Google Forms, and files it creates or you open with it.</li>
+<li><strong>One outside address.</strong> The add-on's server code is technically limited to one external address, Google's Gemini API.</li>
+<li><strong>Protected key.</strong> Our Gemini API key is kept on the server side of the add-on and is never sent to your browser.</li>
+</ul>
 <h2>Gemini API</h2>
 <p>When you press the drafts button, the team's answers for each task (each person's name and what they wrote) are sent to Google's Gemini API, and the drafts it returns are written into the TP Drafts tab. Nothing is sent before you press the button, and there is a daily limit.</p>
 <p>The request goes to Google through our paid Gemini API account. Under Google's terms for paid services, Google does not use prompts or responses to improve its products, and keeps them for a limited time only to detect misuse. Logging of requests in our account is turned off, so we do not keep a copy. See <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>.</p>
@@ -45,11 +54,12 @@ nav{margin-top:6px;font-size:15px}nav a{color:#CFE3DF;margin-inline-end:16px}foo
 <ul>
 <li>We use Google user data only to provide the features you see in the add-on.</li>
 <li>We do not transfer it to anyone, except Google's Gemini API when you ask for drafts.</li>
-<li>No person at Zarmumia (פני רבינוביץ, sole proprietor) reads your data, unless you ask us to for support and agree to it, or the law requires it.</li>
+<li>No person at Zarmumia (פאני רבינוביץ, sole proprietor) reads your data, unless you ask us to for support and agree to it, or the law requires it.</li>
 <li>We never use it for ads, never sell it, and never use it to decide on credit or lending.</li>
-<li>We do not use Google user data to train AI models.</li>
+<li>We do not use Google Workspace APIs, or data received through them, to develop, improve or train generalized or non-personalized AI or ML models.</li>
 </ul>
-<h2>Deleting your data</h2>
+<h2>How long data is kept, and deleting it</h2>
+<p>Your data stays in your Google account until you delete it. We keep no copy. Technical error logs are deleted after 30 days.</p>
 <ul>
 <li>Delete the TP tabs, the form and the playbook document. They are your files.</li>
 <li>Remove the add-on: in Google Sheets, Extensions → Add-ons → Manage add-ons.</li>
@@ -58,6 +68,6 @@ nav{margin-top:6px;font-size:15px}nav a{color:#CFE3DF;margin-inline-end:16px}foo
 <h2>Children</h2>
 <p>The add-on is meant for work teams and is not directed to children.</p>
 <h2>Changes</h2>
-<p>If we change how the add-on uses data, we will update this page and its date, and ask for your consent where the law or Google requires it.</p>
+<p>If we change how the add-on uses Google user data, we will update this page and its date, notify you in the add-on, and ask for your consent where the law or Google requires it.</p>
 <h2>Contact</h2>
-<p>Zarmumia (פני רבינוביץ, sole proprietor), 75 Rothschild St., Kfar Saba, Israel. <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a></p><footer>Team Playbook is made by Zarmumia (פני רבינוביץ, sole proprietor), 75 Rothschild St., Kfar Saba, Israel. Support: <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a>. <a href="team-playbook-privacy.html">Privacy policy</a> · <a href="team-playbook-terms.html">Terms of use</a></footer></main></body></html>
+<p>Zarmumia (פאני רבינוביץ, sole proprietor), 75 Rothschild St., Kfar Saba, Israel. <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a></p><footer>Team Playbook is made by Zarmumia (פאני רבינוביץ, sole proprietor), 75 Rothschild St., Kfar Saba, Israel. Support: <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a>. <a href="team-playbook-privacy.html">Privacy policy</a> · <a href="team-playbook-terms.html">Terms of use</a></footer></main></body></html>
