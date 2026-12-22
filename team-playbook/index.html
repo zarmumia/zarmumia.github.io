@@ -11,13 +11,13 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team Playbook של זרמומיה — ספר הנהלים של העסק, מהראיונות עם הצוות</title>
-<meta name="description" content="Team Playbook הוא תוסף חינמי ל-Claude לבעלי עסקים עם צוות: Claude מראיין אותך, כל עובד ממלא טופס קצר, ומתקבל ספר נהלים — מי אחראי על מה, נהלים צעד אחר צעד, מה עושים כשמשהו משתבש, יעדים ומדדים ושבוע ראשון לעובד חדש — בגוגל דוקס ושיטס שלך.">
+<title>Team Playbook של זרמומיה — ספר הנהלים של העסק, ב-Google Sheets או ב-Claude</title>
+<meta name="description" content="Team Playbook הוא תוסף חינמי לבעלי עסקים עם צוות, בשתי גרסאות: ל-Google Sheets ול-Claude. כל עובד ממלא טופס קצר, רואים איפה הדברים לא מתאימים, מחליטים, ומקבלים ספר נהלים אחד מהתשובות של הצוות.">
 <link rel="canonical" href="https://zarmumia.co.il/team-playbook/">
 <link rel="alternate" hreflang="he" href="https://zarmumia.co.il/team-playbook/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/team-playbook/">
 <link rel="icon" href="/assets/gecko_teal.png">
 <meta property="og:title" content="Team Playbook של זרמומיה">
-<meta property="og:description" content="להוציא את העסק מהראש: ספר נהלים שנכתב מהתשובות של הצוות עצמו, ומראה איפה הדברים לא מתאימים.">
+<meta property="og:description" content="להוציא את העסק מהראש: ספר נהלים שנכתב מהתשובות של הצוות עצמו, ומראה איפה הדברים לא מתאימים. חינם, ב-Google Sheets או ב-Claude.">
 <meta property="og:url" content="https://zarmumia.co.il/team-playbook/">
 <meta property="og:type" content="website">
 <style>
@@ -80,6 +80,14 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
   .row.hd{color:var(--muted);font-size:12px}
   .open{margin-top:10px;background:#FBF0E2;border-radius:12px;padding:10px 12px;font-size:14px}
   .open b{color:#8F4C12}
+  .ctas{display:grid;grid-template-columns:1fr;gap:10px;max-width:340px}
+  .ctas .cta{text-align:center}
+  .vers{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .vers div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line)}
+  .vers b{display:block;margin-bottom:4px}
+  .sub{font-size:17px;margin:22px 0 10px}
+  .sub:first-of-type{margin-top:0}
+  @media (max-width:720px){.vers{grid-template-columns:1fr}.ctas{max-width:none}}
 </style>
 </head>
 <body>
@@ -92,10 +100,13 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
   <div class="hero">
     <div>
       <h1>להוציא את העסק מהראש.<br><em>מהתשובות של הצוות עצמו.</em></h1>
-      <p class="lead">איפה שאתם והצוות מתארים את אותה עבודה אחרת, איפה ששניים חושבים שמשימה היא שלהם, או שאף אחד לא אחראי עליה, הספר מראה את זה, ואתם מחליטים. Claude מראיין אותך, כל עובד ממלא טופס קצר מהטלפון, ומסביב לזה מתקבל ספר נהלים אמיתי: מי אחראי על מה, איך עושים כל משימה, מה עושים כשמשהו משתבש, יעדים ומדדים, ושבוע ראשון לעובד חדש.</p>
-      <a class="cta" href="https://claude.ai/plugins/id/6fbdba0b-5bbb-47ab-96c8-db5cfcb621c1%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">להתקנה חינם ב-Claude</a>
-      <a class="cta2" href="https://github.com/zarmumia/zarmumia-team-playbook" target="_blank" rel="noopener">עוד פרטים ב-GitHub ←</a>
-      <span class="small">תוסף ל-Claude, רשום בספרייה הרשמית של Claude. עובד ב-Claude, ב-Cowork וב-Claude Code, בעברית ובאנגלית.</span>
+      <p class="lead">איפה שאתם והצוות מתארים את אותה עבודה אחרת, איפה ששניים חושבים שמשימה היא שלהם, או שאף אחד לא אחראי עליה, הספר מראה את זה, ואתם מחליטים. כל עובד ממלא טופס קצר, ומהתשובות מתקבל ספר נהלים אחד. אפשר לעבוד ב-Google Sheets או עם Claude.</p>
+      <div class="ctas">
+        <a class="cta" href="https://workspace.google.com/marketplace/app/team_playbook/539416513149" target="_blank" rel="noopener">להתקנה חינם ב-Google Sheets</a>
+        <a class="cta" href="https://claude.ai/plugins/id/6fbdba0b-5bbb-47ab-96c8-db5cfcb621c1%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">להתקנה חינם ב-Claude</a>
+      </div>
+      <a class="cta2" style="margin-inline-start:0" href="https://github.com/zarmumia/zarmumia-team-playbook" target="_blank" rel="noopener">עוד על גרסת Claude ב-GitHub ←</a>
+      <span class="small">שתי הגרסאות בעברית ובאנגלית. גרסת Claude רשומה בספרייה הרשמית של Claude ועובדת ב-Claude, ב-Cowork וב-Claude Code.</span>
     </div>
     <div class="card" aria-label="דוגמה לספר נהלים">
       <div class="h"><b>Team Playbook</b> <small>· סטודיו לילה</small><span class="big">מי אחראי על מה</span><small>גרסה 1 · נכתב מהתשובות של הצוות</small></div>
@@ -109,6 +120,15 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       </div>
     </div>
   </div>
+
+  <section>
+    <h2>איזו גרסה מתאימה לך?</h2>
+    <div class="vers">
+      <div><b>גרסת Google Sheets™</b>רושמים את הצוות והמשימות בגיליון, שולחים טופס Google, מחליטים על כל פער ומקבלים מסמך נהלים ב-Google Docs. לא צריך Claude, רק חשבון Google.</div>
+      <div><b>גרסת Claude</b>Claude מראיין אותך, כל עובד ממלא טופס קצר, והנהלים נכתבים מהתשובות. צריך מנוי Claude.</div>
+    </div>
+    <p class="note">רוצים להתחיל מהר? Google Sheets. רוצים ספר מלא, עם נהלים, יעדים ושבוע ראשון לעובד חדש? Claude.</p>
+  </section>
 
   <section>
     <h2>כל העסק יושב בראש של מישהו</h2>
@@ -125,6 +145,7 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       <div class="step"><span class="n">5</span><br><b>יעדים ומדדים</b><br>לכל תפקיד, מהיעדים שלך ומהתשובות של הצוות. בגוגל שיטס, פתוח לכולם.</div>
       <div class="step"><span class="n">6</span><br><b>שבוע ראשון לעובד חדש</b><br>מה קוראים קודם, את מי שואלים על מה, ומה חדשים בדרך כלל מפספסים.</div>
     </div>
+    <p class="note">זה הספר המלא של גרסת Claude. גרסת Google Sheets מתמקדת בפערים בין התשובות, בדרך אחת לכל משימה, באחראי ובמחליף, ובמסמך אחד שמרכז הכול.</p>
   </section>
 
   <section>
@@ -133,6 +154,7 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       <div><b>מתאר את העבודה, לא שופט אנשים.</b>הספר אף פעם לא מדרג, משווה או מעריך עובדים. כל עובד יודע מראש שהתשובות שלו מגיעות לבעל העסק ונכנסות לספר.</div>
       <div><b>שום צעד לא ממציאים.</b>כל נוהל, אחראי ומדד מגיע ממה שמישהו אמר, וכתוב ממי. מה שאף אחד לא אמר נכנס ל"עדיין פתוח". בלי מדיניות העסקה ובלי ייעוץ משפטי.</div>
     </div>
+    <p class="note">אלה הכללים של גרסת Claude. בגרסת Google Sheets אתם מחליטים על כל פער, ושום דבר לא נשלח ולא נוצר בלי שלחצתם על כפתור.</p>
   </section>
 
   <section>
@@ -146,12 +168,21 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
 
   <section>
     <h2>המידע שלך נשאר אצלך</h2>
+    <h3 class="sub">בגרסת Google Sheets</h3>
+    <ul class="clean">
+      <li>כל מה שהתוסף יוצר נשמר בחשבון Google שלכם. לזרמומיה אין שרת ואין מאגר מידע.</li>
+      <li>השמות וכתובות המייל של הצוות, המשימות וההחלטות נשמרים בגיליון שלכם.</li>
+      <li>ההזמנה לצוות יוצאת מה-Gmail שלכם, רק אחרי שראיתם אותה ולחצתם "שליחה".</li>
+      <li>רשות: אם מבקשים טיוטות, השמות והתשובות של הצוות נשלחים ל-Gemini API של Google. בלי הלחיצה, כלום לא נשלח לשם.</li>
+    </ul>
+    <p class="note"><a href="/team-playbook/addon/team-playbook-privacy-he.html">מדיניות הפרטיות המלאה של גרסת Google Sheets</a></p>
+    <h3 class="sub">בגרסת Claude</h3>
     <ul class="clean">
       <li>הספר בגוגל דוקס ושיטס שלך, והטפסים ב-Tally או ב-Jotform שלך. אתם בוחרים עם מי לשתף. זרמומיה לא מקבלת כלום.</li>
       <li>נשמרים רק שמות פרטיים, תפקידים ואיך עושים את העבודה. בלי טלפונים, בלי כתובות ובלי פרטים אישיים.</li>
       <li>שום דבר לא נשלח בשמך. ההודעות לצוות הן טיוטות, ואתם שולחים.</li>
     </ul>
-    <p class="note">מה צריך: מנוי Claude. רשות: Tally (חינם) או Jotform לטפסים, וחשבון גוגל לספר. שאלות ופידבק: <a href="mailto:info@zarmumia.co.il?subject=Team%20Playbook">info@zarmumia.co.il</a></p>
+    <p class="note">מה צריך: לגרסת Google Sheets, חשבון Google. לגרסת Claude, מנוי Claude, ורשות: Tally (חינם) או Jotform לטפסים, וחשבון גוגל לספר. שאלות ופידבק: <a href="mailto:info@zarmumia.co.il?subject=Team%20Playbook">info@zarmumia.co.il</a></p>
   </section>
 
   <footer><img src="/assets/gecko_teal.png" alt="זרמומיה"><div><b>זרמומיה</b> · <span class="slogan">ופתאום הכול עובד.</span><br>כפר סבא · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/">zarmumia.co.il</a> · <a href="/developments/">עוד כלים</a> · <a href="/accessibility.html">הצהרת נגישות</a> · <a href="/en/team-playbook/" lang="en">English</a></div></footer>

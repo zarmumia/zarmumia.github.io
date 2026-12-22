@@ -11,13 +11,13 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team Playbook by Zarmumia — your business playbook, written from your team's own answers</title>
-<meta name="description" content="Team Playbook is a free Claude plugin for business owners with a team: Claude interviews you, each person answers a short form, and you get a playbook — who owns what, step-by-step procedures, what to do when things go wrong, goals and measures, and a first week for new hires — in your own Google Docs and Sheets.">
+<title>Team Playbook by Zarmumia — your business playbook, in Claude or Google Sheets</title>
+<meta name="description" content="Team Playbook is free for business owners with a team, in two versions: for Claude and for Google Sheets. Each person answers a short form, you see where things don't match, you decide, and you get one playbook from your team's own answers.">
 <link rel="canonical" href="https://zarmumia.co.il/en/team-playbook/">
 <link rel="alternate" hreflang="he" href="https://zarmumia.co.il/team-playbook/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/team-playbook/">
 <link rel="icon" href="/assets/gecko_teal.png">
 <meta property="og:title" content="Team Playbook by Zarmumia">
-<meta property="og:description" content="Get the business out of your head: a playbook written from your team's own answers, showing where things don't match.">
+<meta property="og:description" content="Get the business out of your head: a playbook written from your team's own answers, showing where things don't match. Free, in Claude or Google Sheets.">
 <meta property="og:url" content="https://zarmumia.co.il/en/team-playbook/">
 <meta property="og:type" content="website">
 <style>
@@ -80,6 +80,14 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
   .row.hd{color:var(--muted);font-size:12px}
   .open{margin-top:10px;background:#FBF0E2;border-radius:12px;padding:10px 12px;font-size:14px}
   .open b{color:#8F4C12}
+  .ctas{display:grid;grid-template-columns:1fr;gap:10px;max-width:340px}
+  .ctas .cta{text-align:center}
+  .vers{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .vers div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line)}
+  .vers b{display:block;margin-bottom:4px}
+  .sub{font-size:17px;margin:22px 0 10px}
+  .sub:first-of-type{margin-top:0}
+  @media (max-width:720px){.vers{grid-template-columns:1fr}.ctas{max-width:none}}
 </style>
 </head>
 <body>
@@ -92,10 +100,13 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
   <div class="hero">
     <div>
       <h1>Get the business out of your head.<br><em>In your team's own words.</em></h1>
-      <p class="lead">Where you and your team describe the same work differently, where two people think a task is theirs, or where nobody owns it, the playbook shows it, and you decide. Claude interviews you, each person answers a short form from their phone, and around that you get a real playbook: who owns what, how each task is done, what to do when things go wrong, goals and measures, and a first week for new people.</p>
-      <a class="cta" href="https://claude.ai/plugins/id/6fbdba0b-5bbb-47ab-96c8-db5cfcb621c1%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">Add it free in Claude</a>
-      <a class="cta2" href="https://github.com/zarmumia/zarmumia-team-playbook" target="_blank" rel="noopener">More on GitHub →</a>
-      <span class="small">A Claude plugin, listed in the Claude directory. Works in Claude, Cowork and Claude Code, in English and Hebrew.</span>
+      <p class="lead">Where you and your team describe the same work differently, where two people think a task is theirs, or where nobody owns it, the playbook shows it, and you decide. Each person answers a short form, and their answers become one playbook. Use it with Claude or in Google Sheets.</p>
+      <div class="ctas">
+        <a class="cta" href="https://claude.ai/plugins/id/6fbdba0b-5bbb-47ab-96c8-db5cfcb621c1%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">Add it free in Claude</a>
+        <a class="cta" href="https://workspace.google.com/marketplace/app/team_playbook/539416513149" target="_blank" rel="noopener">Add it free to Google Sheets</a>
+      </div>
+      <a class="cta2" style="margin-inline-start:0" href="https://github.com/zarmumia/zarmumia-team-playbook" target="_blank" rel="noopener">Claude version on GitHub →</a>
+      <span class="small">Both versions work in English and Hebrew. The Claude version is listed in the Claude directory and works in Claude, Cowork and Claude Code.</span>
     </div>
     <div class="card" aria-label="A sample playbook">
       <div class="h"><b>Team Playbook</b> <small>· Studio Lila</small><span class="big">Who owns what</span><small>Version 1 · written from the team's answers</small></div>
@@ -109,6 +120,15 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       </div>
     </div>
   </div>
+
+  <section>
+    <h2>Which version fits you?</h2>
+    <div class="vers">
+      <div><b>Claude version</b>Claude interviews you, each person fills in a short form, and the playbook is written from the answers. Needs a Claude subscription.</div>
+      <div><b>Google Sheets™ version</b>List your team and tasks in a sheet, send a Google Form, decide on each gap, and get a playbook in Google Docs. No Claude needed, just a Google account.</div>
+    </div>
+    <p class="note">Want a quick start? Google Sheets. Want the full playbook, with procedures, goals and a first week for new people? Claude.</p>
+  </section>
 
   <section>
     <h2>The whole business lives in someone's head</h2>
@@ -125,6 +145,7 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       <div class="step"><span class="n">5</span><br><b>Goals and measures</b><br>For each role, from your goals and the team's answers. In Google Sheets, open to everyone.</div>
       <div class="step"><span class="n">6</span><br><b>A first week for new people</b><br>What to read first, who to ask about what, and what new people usually get wrong.</div>
     </div>
+    <p class="note">This is the full playbook of the Claude version. The Google Sheets version focuses on the gaps between answers, one way for each task, an owner and a backup, and one document that holds it all.</p>
   </section>
 
   <section>
@@ -133,6 +154,7 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
       <div><b>It describes the work, never judges people.</b>The playbook never rates, compares or evaluates anyone. Everyone knows from the start that their answers go to the owner and into the playbook.</div>
       <div><b>No invented steps.</b>Every procedure, owner and measure comes from what someone said, and says who. What nobody said goes under "Still open". No employment policy and no legal advice.</div>
     </div>
+    <p class="note">These are the rules of the Claude version. In the Google Sheets version you decide on every gap, and nothing is sent or created without you pressing a button.</p>
   </section>
 
   <section>
@@ -146,12 +168,21 @@ gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
 
   <section>
     <h2>Your data stays with you</h2>
+    <h3 class="sub">In the Claude version</h3>
     <ul class="clean">
       <li>The playbook is in your own Google Docs and Sheets, and the forms in your own Tally or Jotform. You choose who to share with. Zarmumia receives nothing.</li>
       <li>Only first names, roles and how the work is done are kept. No phone numbers or personal details.</li>
       <li>Nothing is sent in your name. Messages to the team are drafts, and you send them.</li>
     </ul>
-    <p class="note">What you need: a Claude subscription. Optional: Tally (free) or Jotform for the forms, and a Google account for the playbook. Questions and feedback: <a href="mailto:info@zarmumia.co.il?subject=Team%20Playbook">info@zarmumia.co.il</a></p>
+    <h3 class="sub">In the Google Sheets version</h3>
+    <ul class="clean">
+      <li>Everything the add-on creates is kept in your own Google account. Zarmumia has no server and no database.</li>
+      <li>Your team's names and email addresses, the tasks and the decisions are kept in your spreadsheet.</li>
+      <li>The team invitation goes out from your own Gmail, only after you preview it and press Send.</li>
+      <li>Optional: if you ask for drafts, your team's names and answers are sent to Google's Gemini API. Without that click, nothing is sent there.</li>
+    </ul>
+    <p class="note"><a href="/team-playbook/addon/team-playbook-privacy.html">Full privacy policy of the Google Sheets version</a></p>
+    <p class="note">What you need: for the Claude version, a Claude subscription, and optionally Tally (free) or Jotform for the forms and a Google account for the playbook. For the Google Sheets version, a Google account. Questions and feedback: <a href="mailto:info@zarmumia.co.il?subject=Team%20Playbook">info@zarmumia.co.il</a></p>
   </section>
 
   <footer><img src="/assets/gecko_teal.png" alt="Zarmumia"><div><b>Zarmumia</b> · <span class="slogan">And suddenly, everything works.</span><br>Kfar Saba, Israel · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/en/">zarmumia.co.il</a> · <a href="/en/developments/">More tools</a> · <a href="/accessibility.html">Accessibility (Hebrew)</a> · <a href="/team-playbook/" lang="he">עברית</a></div></footer>
