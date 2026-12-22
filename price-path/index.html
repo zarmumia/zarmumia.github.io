@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<!-- Google tag (gtag.js) + consent mode -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var zc=null;try{zc=localStorage.getItem('zm_consent');}catch(e){}
+gtag('consent','default',{analytics_storage:zc==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Path של זרמומיה — כמה לגבות, ואיך להעלות מחיר ללקוחות</title>
+<meta name="description" content="Price Path הוא תוסף חינמי ל-Claude לנותני שירות: מחשב מהמספרים שלכם את המחיר הכי נמוך לכל שירות, מראה מה נמכר בהפסד, בונה תוכנית להעלאת מחירים ומנסח הודעה לכל לקוח. אף פעם לא שולח.">
+<link rel="canonical" href="https://zarmumia.co.il/price-path/">
+<link rel="alternate" hreflang="he" href="https://zarmumia.co.il/price-path/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/price-path/">
+<link rel="icon" href="/assets/gecko_teal.png">
+<meta property="og:title" content="Price Path של זרמומיה">
+<meta property="og:description" content="כמה לגבות על כל שירות, ואיך להעלות מחיר בלי לפחד. מהמספרים שלכם.">
+<meta property="og:url" content="https://zarmumia.co.il/price-path/">
+<meta property="og:type" content="website">
+<style>
+  :root{--amber:#B5651D;--amber-d:#8F4C12;--amber-l:#C9772A;--amber-soft:#FBF0E2;--teal:#0E6B66;--teal-soft:#E3F0EE;--red:#B42318;--red-soft:#FDECEA;--bg:#F7F5F1;--ink:#1F1A14;--muted:#6B6155;--line:#E8E1D6;--panel:#FFFFFF}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 90% -12%,#F6E3CC 0%,var(--bg) 62%) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:var(--teal)}
+  ::selection{background:var(--amber);color:#fff}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--amber-d);font-size:22px;text-decoration:none}
+  .brand img{width:36px;height:36px}
+  .by{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--teal);text-decoration:none}
+  .by img{width:20px;height:20px}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:32px 0 48px}
+  h1{font-size:46px;line-height:1.08;margin:0 0 16px;color:var(--ink);letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--amber)}
+  .lead{font-size:20px;color:var(--muted);margin:0 0 24px}
+  .cta{display:inline-block;background:var(--amber);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 10px 24px -12px rgba(143,76,18,.6)}
+  .cta:hover{background:var(--amber-d)}
+  .cta2{display:inline-block;margin-inline-start:10px;color:var(--teal);padding:12px 6px;text-decoration:none;font-weight:bold}
+  .small{display:block;margin-top:12px;font-size:14px;color:var(--muted)}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 50px -24px rgba(31,26,20,.35);overflow:hidden}
+  .card .h{background:linear-gradient(135deg,var(--amber-d),var(--amber) 70%,var(--amber-l));color:#fff;padding:14px 18px}
+  .card .h b{font-size:20px}
+  .card .h .big{font-size:28px;font-weight:800;display:block;margin-top:6px}
+  .card .h small{opacity:.9;font-size:13px}
+  .card .body{padding:6px 18px 14px}
+  .item{padding:10px 0;border-bottom:1px solid var(--line)}
+  .item:last-of-type{border:0}
+  .item small{display:block;color:var(--muted);font-size:13px}
+  .item b{font-size:15px}
+  .tag{float:inline-end;font-size:12px;font-weight:bold;padding:2px 10px;border-radius:999px;margin-inline-start:8px}
+  .tag.red{background:var(--red-soft);color:var(--red)}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+  .tag.yel{background:#FFF4E0;color:#9A5B00}
+  .tag.teal{background:var(--teal-soft);color:var(--teal)}
+  .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .demo{font-size:12px;color:var(--muted);margin:8px 0 0}
+  h2{font-size:27px;color:var(--ink);margin:0 0 18px}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .pain{font-size:19px;color:var(--muted);margin:0}
+  .pain b{color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .step .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--amber-soft);color:var(--amber-d);font-weight:bold;align-items:center;justify-content:center;margin-bottom:8px}
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .rules div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line);border-top:4px solid var(--amber)}
+  .rules div+div{border-top-color:var(--teal)}
+  .rules b{display:block;margin-bottom:4px}
+  ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.clean li::before{content:"✓ ";color:var(--teal);font-weight:bold}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+  footer img{width:34px;height:34px}
+  footer b{color:var(--teal)}
+  footer .slogan{color:var(--amber)}
+  @media (max-width:720px){.hero{grid-template-columns:1fr}.steps,.rules{grid-template-columns:1fr}h1{font-size:34px}.cta2{margin-inline-start:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./"><img src="/assets/gecko_teal.png" alt="">Price Path</a>
+    <a class="by" href="https://zarmumia.co.il/"><img src="/assets/gecko_teal.png" alt="">מבית זרמומיה</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>לדעת כמה לגבות.<br><em>ולהעלות מחיר בלי לפחד.</em></h1>
+      <p class="lead">Price Path מחשב מהמספרים שלכם את המחיר הכי נמוך שכל שירות יכול להימכר בו בלי הפסד. אחר כך הוא עוזר לכם לקבוע מחיר חדש, להתחיל מלקוחות חדשים, ולכתוב הודעה אישית לכל לקוח קיים.</p>
+      <a class="cta" href="https://claude.ai/plugins/id/bbe9fc9c-3ed9-454c-9a5e-1cc48665bde4%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">להתקנה חינם ב-Claude</a>
+      <a class="cta2" href="https://github.com/zarmumia/zarmumia-price-path" target="_blank" rel="noopener">עוד פרטים ב-GitHub ←</a>
+      <span class="small">תוסף ל-Claude, רשום בספרייה הרשמית של Claude. עובד ב-Claude, ב-Cowork וב-Claude Code, בעברית ובאנגלית.</span>
+    </div>
+    <div class="card" aria-label="דוגמה לחישוב של Price Path">
+      <div class="h"><b>Price Path</b> <small>· סטודיו לתנועה</small><span class="big"><span class="num">2</span> מתוך <span class="num">3</span> בהפסד</span><small>שירותים שנמכרים מתחת לרצפה</small></div>
+      <div class="body">
+        <div class="item"><span class="tag red">מתחת לרצפה</span><small>אימון אישי</small><b>גובים <span class="num">220 ₪</span>, הרצפה <span class="num">245 ₪</span></b><small>כל אימון עולה לכם <span class="num">25 ₪</span></small></div>
+        <div class="item"><span class="tag red">מתחת לרצפה</span><small>ליווי חודשי</small><b>גובים <span class="num">850 ₪</span>, הרצפה <span class="num">979 ₪</span></b><small>כל חודש עולה לכם <span class="num">129 ₪</span></small></div>
+        <div class="item"><span class="tag amber">מעל הרצפה</span><small>סדנה</small><b>גובים <span class="num">900 ₪</span>, הרצפה <span class="num">753 ₪</span></b><small>נשארים <span class="num">147 ₪</span> מעל הרצפה</small></div>
+        <p class="demo">דוגמה עם עסק בדיוני, לפני מס.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>המחיר נקבע פעם אחת, ונשאר</h2>
+    <p class="pain">העלויות עולות, העבודה משתפרת, היומן מתמלא, והמחיר נשאר אותו מחיר. להעלות מרגיש מסוכן, אז דוחים לשנה הבאה. ובינתיים שוכחים לספור את ההכנה, הנסיעות, התיקונים וההודעות. <b>כך אפשר לעבוד קשה, למכור הרבה, ולהפסיד על כל מכירה בלי לדעת.</b></p>
+  </section>
+
+  <section>
+    <h2>מה מקבלים</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><br><b>רצפה לכל שירות</b><br>המחיר הכי נמוך שעדיין משלם לכם את מה שאתם צריכים, אחרי עלויות. כל שורה בחישוב גלויה.</div>
+      <div class="step"><span class="n">2</span><br><b>מה נמכר בהפסד</b><br>כל שירות שהמחיר שלו מתחת לרצפה, וכמה כל מכירה כזאת עולה לכם.</div>
+      <div class="step"><span class="n">3</span><br><b>מה אחרים מפרסמים</b><br>מחירים שמתחרים פרסמו, עם קישור ותאריך. אם נמצאו מעט, כתוב שנמצאו מעט.</div>
+      <div class="step"><span class="n">4</span><br><b>תוכנית העלאה</b><br>קודם לקוחות חדשים. אחרי שלושה שאמרו כן, עוברים ללקוחות הקיימים, כל אחד עם תאריך והודעה מראש.</div>
+      <div class="step"><span class="n">5</span><br><b>הודעה לכל לקוח</b><br>קצרה וחמה, בקול שלכם. וגם מה לענות כשאומרים "זה יותר ממה שחשבתי".</div>
+      <div class="step"><span class="n">6</span><br><b>מעקב</b><br>מי אמר כן, מי התלבט, ומתי הגיע הזמן לשלב הבא.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>שני כללים שלא משתנים</h2>
+    <div class="rules">
+      <div><b>אתם קובעים כל מחיר.</b>הרצפה היא לא המחיר המומלץ, היא הקו שמתחתיו מפסידים. Price Path מראה אפשרויות ומה כל אחת אומרת, ואתם בוחרים.</div>
+      <div><b>מנסח, אף פעם לא שולח.</b>ההודעות ללקוחות הן טיוטות, ואתם שולחים. מחיר של מתחרה מוצג רק עם קישור, ואף פעם לא מנחשים אותו.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>למי זה מתאים</h2>
+    <ul class="clean">
+      <li>נותני שירות: פרילנסרים, יועצים, מטפלים ומאמנים, יופי וטיפוח, הנהלת חשבונות, מורים פרטיים, ניקיון ובעלי מקצוע.</li>
+      <li>מי שלא העלה מחיר יותר משנה, או שכמעט כל מי שמקבל ממנו הצעה אומר כן.</li>
+    </ul>
+    <p class="note">לא מתאים לתמחור של מוצרים, חנויות אונליין או תוכנה.</p>
+  </section>
+
+  <section>
+    <h2>המידע שלך נשאר אצלך</h2>
+    <ul class="clean">
+      <li>המספרים, הלקוחות והתוכנית נשמרים בתיקייה שלכם. אין שרת, וזרמומיה לא מקבלת כלום.</li>
+      <li>על כל לקוח נשמרים רק שם, שירות, מחיר ותאריכים. בלי טלפונים, בלי מיילים ובלי כתובות.</li>
+      <li>זה לא ייעוץ פיננסי, משפטי או ייעוץ מס. שיעורי מס וחוזים הם עניין לרואה החשבון או לעורך הדין שלכם.</li>
+    </ul>
+    <p class="note">מה צריך: מנוי Claude, עם הרצת קוד וחיפוש באינטרנט פעילים. השאלות הראשונות לוקחות בערך רבע שעה. שאלות ופידבק: <a href="mailto:info@zarmumia.co.il?subject=Price%20Path">info@zarmumia.co.il</a></p>
+  </section>
+
+  <footer><img src="/assets/gecko_teal.png" alt="זרמומיה"><div><b>זרמומיה</b> · <span class="slogan">ופתאום הכול עובד.</span><br>כפר סבא · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/">zarmumia.co.il</a> · <a href="/developments/">עוד כלים</a> · <a href="/accessibility.html">הצהרת נגישות</a> · <a href="/en/price-path/" lang="en">English</a></div></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af25e1ce60da4e47a6f8aef2f327b9a2"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

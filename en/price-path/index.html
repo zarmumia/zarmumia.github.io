@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<!-- Google tag (gtag.js) + consent mode -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+var zc=null;try{zc=localStorage.getItem('zm_consent');}catch(e){}
+gtag('consent','default',{analytics_storage:zc==='yes'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+gtag('js',new Date());gtag('config','G-Y8C4NEDQ7J');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8C4NEDQ7J"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Path by Zarmumia — what to charge, and how to raise your prices</title>
+<meta name="description" content="Price Path is a free Claude plugin for service businesses: it works out the lowest price for each service from your own numbers, shows what sells at a loss, plans the raise and drafts a message to each client. It never sends.">
+<link rel="canonical" href="https://zarmumia.co.il/en/price-path/">
+<link rel="alternate" hreflang="he" href="https://zarmumia.co.il/price-path/"><link rel="alternate" hreflang="en" href="https://zarmumia.co.il/en/price-path/">
+<link rel="icon" href="/assets/gecko_teal.png">
+<meta property="og:title" content="Price Path by Zarmumia">
+<meta property="og:description" content="What to charge for each service, and how to raise it without the fear. From your own numbers.">
+<meta property="og:url" content="https://zarmumia.co.il/en/price-path/">
+<meta property="og:type" content="website">
+<style>
+  :root{--amber:#B5651D;--amber-d:#8F4C12;--amber-l:#C9772A;--amber-soft:#FBF0E2;--teal:#0E6B66;--teal-soft:#E3F0EE;--red:#B42318;--red-soft:#FDECEA;--bg:#F7F5F1;--ink:#1F1A14;--muted:#6B6155;--line:#E8E1D6;--panel:#FFFFFF}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 90% -12%,#F6E3CC 0%,var(--bg) 62%) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  a{color:var(--teal)}
+  ::selection{background:var(--amber);color:#fff}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--amber-d);font-size:22px;text-decoration:none}
+  .brand img{width:36px;height:36px}
+  .by{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--teal);text-decoration:none}
+  .by img{width:20px;height:20px}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:32px 0 48px}
+  h1{font-size:46px;line-height:1.08;margin:0 0 16px;color:var(--ink);letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--amber)}
+  .lead{font-size:20px;color:var(--muted);margin:0 0 24px}
+  .cta{display:inline-block;background:var(--amber);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 10px 24px -12px rgba(143,76,18,.6)}
+  .cta:hover{background:var(--amber-d)}
+  .cta2{display:inline-block;margin-inline-start:10px;color:var(--teal);padding:12px 6px;text-decoration:none;font-weight:bold}
+  .small{display:block;margin-top:12px;font-size:14px;color:var(--muted)}
+  .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 50px -24px rgba(31,26,20,.35);overflow:hidden}
+  .card .h{background:linear-gradient(135deg,var(--amber-d),var(--amber) 70%,var(--amber-l));color:#fff;padding:14px 18px}
+  .card .h b{font-size:20px}
+  .card .h .big{font-size:28px;font-weight:800;display:block;margin-top:6px}
+  .card .h small{opacity:.9;font-size:13px}
+  .card .body{padding:6px 18px 14px}
+  .item{padding:10px 0;border-bottom:1px solid var(--line)}
+  .item:last-of-type{border:0}
+  .item small{display:block;color:var(--muted);font-size:13px}
+  .item b{font-size:15px}
+  .tag{float:inline-end;font-size:12px;font-weight:bold;padding:2px 10px;border-radius:999px;margin-inline-start:8px}
+  .tag.red{background:var(--red-soft);color:var(--red)}
+  .tag.amber{background:var(--amber-soft);color:var(--amber)}
+  .tag.yel{background:#FFF4E0;color:#9A5B00}
+  .tag.teal{background:var(--teal-soft);color:var(--teal)}
+  .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .demo{font-size:12px;color:var(--muted);margin:8px 0 0}
+  h2{font-size:27px;color:var(--ink);margin:0 0 18px}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .pain{font-size:19px;color:var(--muted);margin:0}
+  .pain b{color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .step .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--amber-soft);color:var(--amber-d);font-weight:bold;align-items:center;justify-content:center;margin-bottom:8px}
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .rules div{background:var(--panel);border-radius:16px;padding:18px;border:1px solid var(--line);border-top:4px solid var(--amber)}
+  .rules div+div{border-top-color:var(--teal)}
+  .rules b{display:block;margin-bottom:4px}
+  ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.clean li::before{content:"✓ ";color:var(--teal);font-weight:bold}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+  footer img{width:34px;height:34px}
+  footer b{color:var(--teal)}
+  footer .slogan{color:var(--amber)}
+  @media (max-width:720px){.hero{grid-template-columns:1fr}.steps,.rules{grid-template-columns:1fr}h1{font-size:34px}.cta2{margin-inline-start:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./"><img src="/assets/gecko_teal.png" alt="">Price Path</a>
+    <a class="by" href="https://zarmumia.co.il/en/"><img src="/assets/gecko_teal.png" alt="">by Zarmumia</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Know what to charge.<br><em>Raise it without the fear.</em></h1>
+      <p class="lead">Price Path works out, from your own numbers, the lowest price each service can be sold at without losing money. Then it helps you set a new price, start with new clients, and write a personal message to each existing one.</p>
+      <a class="cta" href="https://claude.ai/plugins/id/bbe9fc9c-3ed9-454c-9a5e-1cc48665bde4%40anthropic-plugin-directory?via=directory" target="_blank" rel="noopener">Add it free in Claude</a>
+      <a class="cta2" href="https://github.com/zarmumia/zarmumia-price-path" target="_blank" rel="noopener">More on GitHub →</a>
+      <span class="small">A Claude plugin, listed in the Claude directory. Works in Claude, Cowork and Claude Code, in English and Hebrew.</span>
+    </div>
+    <div class="card" aria-label="A sample Price Path result">
+      <div class="h"><b>Price Path</b> <small>· Movement studio</small><span class="big">2 of 3 lose money</span><small>Services sold below their floor</small></div>
+      <div class="body">
+        <div class="item"><span class="tag red">Below floor</span><small>Personal session</small><b>Charging $85, floor $98</b><small>Each session costs you $13</small></div>
+        <div class="item"><span class="tag red">Below floor</span><small>Monthly coaching</small><b>Charging $340, floor $392</b><small>Each month costs you $52</small></div>
+        <div class="item"><span class="tag amber">Above floor</span><small>Workshop</small><b>Charging $360, floor $301</b><small>$59 above the floor</small></div>
+        <p class="demo">A sample with a made-up business, before tax.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>The price gets set once, and stays</h2>
+    <p class="pain">Costs go up, the work gets better, the calendar fills, and the price stays the same. Raising it feels risky, so it waits another year. Meanwhile nobody counts the prep, the travel, the revisions and the messages. <b>You can work hard, sell a lot, and lose money on every sale without knowing.</b></p>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><br><b>A floor for every service</b><br>The lowest price that still pays you what you need, after costs. Every line of the math is shown.</div>
+      <div class="step"><span class="n">2</span><br><b>What sells at a loss</b><br>Each service priced below its floor, and what every sale of it costs you.</div>
+      <div class="step"><span class="n">3</span><br><b>What others publish</b><br>Prices competitors have published, with a link and a date. If only a few were found, it says so.</div>
+      <div class="step"><span class="n">4</span><br><b>A raise plan</b><br>New clients first. After three say yes, existing clients, each with their own date and notice.</div>
+      <div class="step"><span class="n">5</span><br><b>A message for each client</b><br>Short and warm, in your voice. Plus what to say to "that's more than I expected".</div>
+      <div class="step"><span class="n">6</span><br><b>Tracking</b><br>Who said yes, who hesitated, and when it's time for the next step.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Two rules that never change</h2>
+    <div class="rules">
+      <div><b>You set every price.</b>The floor is not the recommended price. It is the line under which you lose money. Price Path shows the options and what each one means, and you choose.</div>
+      <div><b>It drafts, it never sends.</b>Messages to clients are drafts, and you send them. A competitor's price is shown only with its link, and never guessed.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who it is for</h2>
+    <ul class="clean">
+      <li>Service businesses: freelancers, consultants, therapists and coaches, beauty and wellness, bookkeepers, tutors, cleaners and other trades.</li>
+      <li>Anyone who hasn't raised a price in over a year, or whose quotes almost always get a yes.</li>
+    </ul>
+    <p class="note">Not for pricing products, online stores or software.</p>
+  </section>
+
+  <section>
+    <h2>Your data stays with you</h2>
+    <ul class="clean">
+      <li>Your numbers, clients and plan are kept in your own folder. There is no server, and Zarmumia receives nothing.</li>
+      <li>For each client it keeps only a name, service, price and dates. No phone numbers, emails or addresses.</li>
+      <li>It is not financial, legal or tax advice. Tax rates and contracts are for your accountant or lawyer.</li>
+    </ul>
+    <p class="note">What you need: a Claude subscription, with code execution and web search turned on. The first questions take about 15 minutes. Questions and feedback: <a href="mailto:info@zarmumia.co.il?subject=Price%20Path">info@zarmumia.co.il</a></p>
+  </section>
+
+  <footer><img src="/assets/gecko_teal.png" alt="Zarmumia"><div><b>Zarmumia</b> · <span class="slogan">And suddenly, everything works.</span><br>Kfar Saba, Israel · <a href="mailto:info@zarmumia.co.il">info@zarmumia.co.il</a> · <a href="https://zarmumia.co.il/en/">zarmumia.co.il</a> · <a href="/en/developments/">More tools</a> · <a href="/accessibility.html">Accessibility (Hebrew)</a> · <a href="/price-path/" lang="he">עברית</a></div></footer>
+</div>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af25e1ce60da4e47a6f8aef2f327b9a2"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
